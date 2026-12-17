@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+/*
+  Linen / Dolphin / Amethyst
+  --bg-primary    #FDF1E2  page canvas        → bg-linen
+  --bg-secondary  #F5E6D3  soft surface        → bg-linen-soft
+  --surface-dark  #655A7C  Dolphin showcase    → bg-dolphin
+  --surface-deep  #2D2638  text and footer     → text-deep / bg-deep
+  --accent        #AB92BF  Amethyst            → text-accent / border-accent
+  --text-muted    #6E657A  eyebrows, subtitles → text-muted
+  --whatsapp      #25D366  inquiry buttons     → bg-whatsapp
+
+  next/font sets --font-playfair and --font-inter on <html>.
+  Tailwind font-serif / font-sans read those variables.
+*/
+
+:root {
+  --bg-primary: #FDF1E2;
+  --bg-secondary: #F5E6D3;
+  --surface-dark: #655A7C;
+  --surface-deep: #2D2638;
+  --accent: #AB92BF;
+  --text-muted: #6E657A;
+  --whatsapp: #25D366;
+}
+
+@theme inline {
+  --color-linen: var(--bg-primary);
+  --color-linen-soft: var(--bg-secondary);
+  --color-dolphin: var(--surface-dark);
+  --color-deep: var(--surface-deep);
+  --color-accent: var(--accent);
+  --color-muted: var(--text-muted);
+  --color-whatsapp: var(--whatsapp);
+
+  --font-sans: var(--font-inter), Inter, ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-playfair), "Playfair Display", Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background: var(--bg-primary);
+  color: var(--surface-deep);
+  font-family: var(--font-inter), Inter, ui-sans-serif, system-ui, sans-serif;
+}
+
+section[id] {
+  scroll-margin-top: 4.5rem;
+}
