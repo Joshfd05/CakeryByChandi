@@ -8,7 +8,7 @@ export const seasonal = {
   isActive: true,
   title: "Christmas Collection",
   subtitle:
-    "Make this Christmas the most delicious one ever with Cakery by Chandi. Every cake can be customized as you wish.",
+    "Make this Christmas the most delicious one ever with Cakery by Ruvani. Every cake can be customized as you wish.",
   packages: [
     { id: "christmas-cake-piece", name: "Christmas Cake (1 piece)", priceLkr: 250 },
     { id: "christmas-cake-500", name: "Christmas Cake (500 g)", priceLkr: 2500 },

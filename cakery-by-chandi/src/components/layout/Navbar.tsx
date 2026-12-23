@@ -2,11 +2,10 @@
 
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
-import { business, navigation, whatsappHref } from "@/data/business";
+import { business, defaultInquiry, navigation, whatsappHref } from "@/data/business";
 import { seasonal } from "@/data/seasonal";
+import { BrandLogo } from "@/components/ui/BrandLogo";
 import { whatsappButtonCompactClass } from "@/components/ui/button-styles";
-
-const inquiryMessage = "Hello Chandi, I would like to inquire about a cake.";
 
 export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -40,8 +39,11 @@ export function Navbar() {
         }`}
       >
         <div className="mx-auto flex h-full max-w-7xl items-center justify-between gap-4 px-6">
-          <a href="#home" className="font-serif text-lg tracking-tight">
-            Cakery <span className="italic">by Chandi</span>
+          <a href="#home" className="flex items-center gap-2.5">
+            <BrandLogo variant="mark" className="h-10 w-auto" priority />
+            <span className="font-serif text-lg tracking-tight">
+              Cakery <span className="italic">by {business.shortName}</span>
+            </span>
           </a>
 
           <nav className="hidden items-center gap-6 lg:flex" aria-label="Primary">
@@ -58,7 +60,7 @@ export function Navbar() {
 
           <div className="flex items-center gap-3">
             <a
-              href={whatsappHref(inquiryMessage)}
+              href={whatsappHref(defaultInquiry)}
               target="_blank"
               rel="noopener noreferrer"
               className={`${whatsappButtonCompactClass} max-sm:hidden`}
@@ -99,7 +101,7 @@ export function Navbar() {
             ))}
           </ul>
           <a
-            href={whatsappHref(inquiryMessage)}
+            href={whatsappHref(defaultInquiry)}
             target="_blank"
             rel="noopener noreferrer"
             className={`${whatsappButtonCompactClass} mt-8`}

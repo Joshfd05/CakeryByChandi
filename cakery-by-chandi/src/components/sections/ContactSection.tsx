@@ -3,6 +3,7 @@ import { business, whatsappHref } from "@/data/business";
 import { whatsappButtonClass } from "@/components/ui/button-styles";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
+import { SocialLinks } from "@/components/ui/SocialLinks";
 import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
 
 export function ContactSection() {
@@ -13,7 +14,7 @@ export function ContactSection() {
           eyebrow="Contact"
           title="Inquire on"
           emphasis="WhatsApp"
-          subtitle="Share the occasion, the date, and what you would like made. Chandi replies directly."
+          subtitle="Share the occasion, the date, and what you would like made. Ruvani replies directly."
         />
 
         <div className="mx-auto mt-12 max-w-xl border border-accent/40 bg-linen-soft px-6 py-10 text-center sm:px-10">
@@ -35,7 +36,7 @@ export function ContactSection() {
             Wennappuwa, and home deliveries are also possible.
           </p>
           <a
-            href={whatsappHref("Hello Chandi, I would like to make an inquiry.")}
+            href={whatsappHref("Hello Ruvani, I would like to make an inquiry.")}
             target="_blank"
             rel="noopener noreferrer"
             className={`${whatsappButtonClass} mt-8 gap-2`}
@@ -43,6 +44,10 @@ export function ContactSection() {
             <WhatsAppIcon className="h-4 w-4" />
             Send message
           </a>
+          <SocialLinks
+            className="mt-6 text-sm text-deep"
+            linkClassName="underline decoration-accent underline-offset-4"
+          />
         </div>
       </Container>
     </section>

@@ -30,7 +30,7 @@ export function WeddingShowcaseSection() {
         <div className="mt-12 text-center">
           <a
             href={whatsappHref(
-              "Hello Chandi, I would like to inquire about a wedding cake.",
+              "Hello Ruvani, I would like to inquire about a wedding cake.",
             )}
             target="_blank"
             rel="noopener noreferrer"

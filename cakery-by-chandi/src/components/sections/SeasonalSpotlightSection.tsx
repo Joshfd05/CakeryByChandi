@@ -23,7 +23,7 @@ export function SeasonalSpotlightSection() {
               <p className="mt-4 font-serif text-2xl text-deep">{formatLkr(item.priceLkr)}</p>
               <a
                 href={whatsappHref(
-                  `Hello Chandi, I would like to inquire about ${item.name}.`,
+                  `Hello Ruvani, I would like to inquire about ${item.name}.`,
                 )}
                 target="_blank"
                 rel="noopener noreferrer"

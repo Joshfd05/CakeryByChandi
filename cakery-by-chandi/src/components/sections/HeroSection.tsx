@@ -1,8 +1,9 @@
 "use client";
 
 import { motion, useReducedMotion } from "framer-motion";
-import { business, whatsappHref } from "@/data/business";
+import { business, defaultInquiry, whatsappHref } from "@/data/business";
 import { seasonal } from "@/data/seasonal";
+import { BrandLogo } from "@/components/ui/BrandLogo";
 import {
   outlineOnDarkClass,
   whatsappButtonClass,
@@ -28,28 +29,28 @@ export function HeroSection() {
       />
 
       <motion.div
-        className="relative z-10 mx-auto max-w-3xl px-6 py-24 text-center text-white"
+        className="relative z-10 mx-auto max-w-3xl px-6 py-16 text-center text-white"
         initial={reduce ? false : { opacity: 0, y: 16 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.55, ease: "easeOut" }}
       >
+        <BrandLogo
+          className="mx-auto mb-5 h-auto w-[148px] sm:w-[176px]"
+          priority
+        />
         <p className="text-[11px] font-medium tracking-[0.32em] text-white/80 uppercase">
           Wennappuwa · Sri Lanka
         </p>
-        <h1 className="mt-6 font-serif text-[clamp(2.75rem,6vw,5.25rem)] leading-[1.05] font-normal tracking-tight">
+        <h1 className="mt-4 font-serif text-[clamp(2.5rem,5.4vw,4.75rem)] leading-[1.05] font-normal tracking-tight">
           Custom cakes
           <span className="mt-1 block text-accent italic">& wedding structures</span>
         </h1>
-        <p className="mt-6 font-serif text-xl text-white/90 italic sm:text-2xl">
+        <p className="mt-5 font-serif text-xl text-white/90 italic sm:text-2xl">
           By {business.founder}
-        </p>
-        <p className="mx-auto mt-5 max-w-md text-sm leading-relaxed font-light text-white/80 sm:text-base">
-          Handmade cakes, sugar florals, and shorteats from Wennappuwa, arranged
-          directly on WhatsApp.
         </p>
         <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
           <a
-            href={whatsappHref("Hello Chandi, I would like to inquire about a cake.")}
+            href={whatsappHref(defaultInquiry)}
             target="_blank"
             rel="noopener noreferrer"
             className={whatsappButtonClass}

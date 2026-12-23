@@ -2,7 +2,6 @@
 
 import { useState } from "react";
 import Image from "next/image";
-import { business } from "@/data/business";
 import {
   galleryAspectClass,
   galleryCategories,
@@ -11,6 +10,7 @@ import {
 } from "@/data/gallery";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
+import { SocialLinks } from "@/components/ui/SocialLinks";
 
 export function GallerySection() {
   const [category, setCategory] = useState<GalleryCategory>("All");
@@ -86,17 +86,13 @@ export function GallerySection() {
           </p>
         ) : null}
 
-        <p className="mt-12 text-center text-sm font-light text-muted">
-          More of the atelier on{" "}
-          <a
-            href={business.tiktokUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="tracking-[0.12em] text-deep uppercase underline decoration-accent underline-offset-4"
-          >
-            {business.tiktokHandle}
-          </a>
-        </p>
+        <div className="mt-12 text-center">
+          <p className="text-sm font-light text-muted">More of the atelier on</p>
+          <SocialLinks
+            className="mt-4 text-[11px] tracking-[0.16em] text-deep uppercase"
+            linkClassName="underline decoration-accent underline-offset-4"
+          />
+        </div>
       </Container>
     </section>
   );

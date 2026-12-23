@@ -61,7 +61,7 @@ export const offeringTabs: readonly OfferingTab[] = [
         action: {
           label: "Inquire",
           href: whatsappHref(
-            "Hello Chandi, I would like to inquire about a milestone cake.",
+            "Hello Ruvani, I would like to inquire about a milestone cake.",
           ),
         },
         image: {
@@ -78,7 +78,7 @@ export const offeringTabs: readonly OfferingTab[] = [
         action: {
           label: "Inquire",
           href: whatsappHref(
-            "Hello Chandi, I would like to inquire about a bento cake or cupcakes.",
+            "Hello Ruvani, I would like to inquire about a bento cake or cupcakes.",
           ),
         },
         image: {
@@ -95,12 +95,29 @@ export const offeringTabs: readonly OfferingTab[] = [
         action: {
           label: "Inquire",
           href: whatsappHref(
-            "Hello Chandi, I would like to inquire about a Holy Communion cake.",
+            "Hello Ruvani, I would like to inquire about a Holy Communion cake.",
           ),
         },
         image: {
           src: "/images/holy-communion-chalice.jpg",
           alt: "Square Holy Communion cake with a gold chalice, grapes, and a cross",
+        },
+      },
+      {
+        id: "birthday-structures",
+        title: "Birthday Structures",
+        description:
+          "Tiered birthday cakes built as a centrepiece, with florals, metallics, and the details of the day.",
+        tags: ["Birthdays", "Structures"],
+        action: {
+          label: "Inquire",
+          href: whatsappHref(
+            "Hello Ruvani, I would like to inquire about a birthday structure.",
+          ),
+        },
+        image: {
+          src: "/images/birthday-structures.jpg",
+          alt: "Four-tier purple 18th birthday cake with sugar florals, gold leaf, and a balloon display",
         },
       },
     ],
@@ -118,7 +135,7 @@ export const offeringTabs: readonly OfferingTab[] = [
         action: {
           label: "Inquire",
           href: whatsappHref(
-            "Hello Chandi, I would like to inquire about shorteats.",
+            "Hello Ruvani, I would like to inquire about shorteats.",
           ),
         },
         image: {
@@ -134,7 +151,7 @@ export const offeringTabs: readonly OfferingTab[] = [
         action: {
           label: "Inquire",
           href: whatsappHref(
-            "Hello Chandi, I would like to inquire about sweet boxes.",
+            "Hello Ruvani, I would like to inquire about sweet boxes.",
           ),
         },
         image: {

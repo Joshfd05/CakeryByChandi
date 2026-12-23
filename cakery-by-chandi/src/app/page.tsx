@@ -4,7 +4,7 @@ import { Navbar } from "@/components/layout/Navbar";
 import { ContactSection } from "@/components/sections/ContactSection";
 import { GallerySection } from "@/components/sections/GallerySection";
 import { HeroSection } from "@/components/sections/HeroSection";
-import { MeetChandiSection } from "@/components/sections/MeetChandiSection";
+import { MeetRuvaniSection } from "@/components/sections/MeetRuvaniSection";
 import { OfferingsSection } from "@/components/sections/OfferingsSection";
 import { SeasonalSpotlightSection } from "@/components/sections/SeasonalSpotlightSection";
 import { WeddingShowcaseSection } from "@/components/sections/WeddingShowcaseSection";
@@ -18,7 +18,7 @@ export default function Home() {
         <SeasonalSpotlightSection />
         <OfferingsSection />
         <WeddingShowcaseSection />
-        <MeetChandiSection />
+        <MeetRuvaniSection />
         <GallerySection />
         <ContactSection />
       </main>
