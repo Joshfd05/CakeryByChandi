@@ -11,6 +11,10 @@ export type Offering = {
   description: string;
   tags: readonly string[];
   action: OfferingAction;
+  image?: {
+    src: string;
+    alt: string;
+  };
 };
 
 export type OfferingTab = {
@@ -31,6 +35,10 @@ export const offeringTabs: readonly OfferingTab[] = [
           "Tiered cakes and wedding structures finished with handmade sugar florals.",
         tags: ["Weddings", "Structures", "Sugar florals"],
         action: { label: "Explore", href: "#weddings" },
+        image: {
+          src: "/images/wedding-structures.jpg",
+          alt: "Tiered wedding cake with handmade sugar florals",
+        },
       },
       {
         id: "birthday-cakes",
@@ -39,6 +47,10 @@ export const offeringTabs: readonly OfferingTab[] = [
           "Birthday cakes designed around the person, the palette, and the celebration.",
         tags: ["Birthdays", "Custom"],
         action: { label: "Explore", href: "#gallery" },
+        image: {
+          src: "/images/birthday-cakes.jpg",
+          alt: "White birthday cake with a pink lily, rose, and pearl draping",
+        },
       },
       {
         id: "milestone-cakes",

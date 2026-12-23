@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import { offeringTabs, type OfferingTab } from "@/data/offerings";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -64,7 +65,19 @@ export function OfferingsSection() {
                   aria-hidden
                   className="absolute inset-y-0 left-0 w-0.5 origin-top scale-y-0 bg-accent transition-transform duration-300 group-hover:scale-y-100"
                 />
-                <div className="aspect-[5/4] bg-[linear-gradient(145deg,#f5e6d3_0%,#e4d4ea_100%)]" />
+                {item.image ? (
+                  <div className="relative aspect-[4/5] overflow-hidden bg-linen-soft">
+                    <Image
+                      src={item.image.src}
+                      alt={item.image.alt}
+                      fill
+                      sizes="(min-width: 640px) 50vw, 100vw"
+                      className="object-cover object-center"
+                    />
+                  </div>
+                ) : (
+                  <div className="aspect-[5/4] bg-[linear-gradient(145deg,#f5e6d3_0%,#e4d4ea_100%)]" />
+                )}
                 <div className="flex flex-1 flex-col p-6">
                   <h3 className="font-serif text-2xl leading-snug text-deep">{item.title}</h3>
                   <p className="mt-3 text-sm leading-relaxed font-light text-muted">
