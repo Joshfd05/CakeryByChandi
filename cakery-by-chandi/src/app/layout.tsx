@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Inter, Playfair_Display } from "next/font/google";
 import "./globals.css";
 
@@ -22,6 +22,11 @@ export const metadata: Metadata = {
     "Cakery by Chandi | Custom Cakes, Wedding Structures & Shorteats — Wennappuwa, Sri Lanka",
   description:
     "Personal cake atelier of Ruvani Fernando in Wennappuwa, Sri Lanka. Custom cakes, wedding structures, sugar-craft, and shorteats. Inquiries via WhatsApp.",
+};
+
+export const viewport: Viewport = {
+  colorScheme: "only light",
+  themeColor: "#FDF1E2",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
