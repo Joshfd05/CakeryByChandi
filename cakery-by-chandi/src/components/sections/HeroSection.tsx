@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect, useRef } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import { business, defaultInquiry, whatsappHref } from "@/data/business";
 import { seasonal } from "@/data/seasonal";
@@ -11,21 +12,52 @@ import {
 
 export function HeroSection() {
   const reduce = useReducedMotion();
+  const videoRef = useRef<HTMLVideoElement>(null);
   const nextHref = seasonal.isActive ? "#christmas" : "#creations";
 
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video) return;
+
+    if (reduce) {
+      video.pause();
+      return;
+    }
+
+    const play = () => {
+      void video.play().catch(() => undefined);
+    };
+
+    play();
+    video.addEventListener("canplay", play);
+    return () => video.removeEventListener("canplay", play);
+  }, [reduce]);
+
   return (
-    <section id="home" className="relative flex min-h-screen items-center justify-center">
+    <section
+      id="home"
+      className="relative flex min-h-dvh items-center justify-center overflow-hidden"
+    >
+      <video
+        ref={videoRef}
+        className="absolute inset-0 h-full w-full object-cover object-[center_42%]"
+        autoPlay={!reduce}
+        muted
+        loop
+        playsInline
+        preload="metadata"
+        poster="/hero/hero-poster.jpg"
+        aria-hidden
+      >
+        <source src="/hero/hero.mp4" type="video/mp4" />
+      </video>
       <div
         aria-hidden
-        className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(171,146,191,0.38),transparent_52%),linear-gradient(180deg,#4a3f58_0%,#2d2638_52%,#241e2e_100%)]"
+        className="absolute inset-0 bg-[linear-gradient(180deg,rgba(28,22,34,0.62)_0%,rgba(36,28,40,0.42)_42%,rgba(24,18,28,0.78)_100%)]"
       />
       <div
         aria-hidden
-        className="absolute inset-0 bg-[linear-gradient(180deg,rgba(45,38,56,0.28),rgba(36,28,24,0.62))]"
-      />
-      <div
-        aria-hidden
-        className="absolute inset-0 bg-[radial-gradient(circle_at_50%_115%,rgba(253,241,226,0.16),transparent_42%)]"
+        className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(45,38,56,0.18),rgba(24,18,28,0.55)_78%)]"
       />
 
       <motion.div
