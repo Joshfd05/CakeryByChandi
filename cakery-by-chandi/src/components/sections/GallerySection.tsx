@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import { business } from "@/data/business";
 import {
   galleryAspectClass,
@@ -24,7 +25,7 @@ export function GallerySection() {
           eyebrow="Gallery"
           title="Recent"
           emphasis="work"
-          subtitle="A place for photographs of cakes, wedding structures, and the sweet table. Frames below are ready for Chandi's own images."
+          subtitle="Photographs of cakes, wedding structures, Holy Communion cakes, and the sweet table."
         />
 
         <div className="mt-10 flex flex-wrap justify-center gap-2">
@@ -54,9 +55,21 @@ export function GallerySection() {
               key={item.id}
               className="mb-4 break-inside-avoid border border-accent/40 bg-linen"
             >
-              <div
-                className={`${galleryAspectClass[item.aspect]} bg-[linear-gradient(160deg,#f5e6d3_0%,#e7d5ec_55%,#fdf1e2_100%)]`}
-              />
+              {item.image ? (
+                <div className={`relative overflow-hidden ${galleryAspectClass[item.aspect]}`}>
+                  <Image
+                    src={item.image.src}
+                    alt={item.image.alt}
+                    fill
+                    sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+                    className="object-cover object-center"
+                  />
+                </div>
+              ) : (
+                <div
+                  className={`${galleryAspectClass[item.aspect]} bg-[linear-gradient(160deg,#f5e6d3_0%,#e7d5ec_55%,#fdf1e2_100%)]`}
+                />
+              )}
               <figcaption className="px-4 py-4">
                 <p className="text-[10px] tracking-[0.18em] text-accent uppercase">
                   {item.category}

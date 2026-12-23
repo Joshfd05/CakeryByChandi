@@ -64,6 +64,10 @@ export const offeringTabs: readonly OfferingTab[] = [
             "Hello Chandi, I would like to inquire about a milestone cake.",
           ),
         },
+        image: {
+          src: "/images/milestone-cakes.jpg",
+          alt: "Four-tier anniversary cake with sugar florals and a gold 70 topper",
+        },
       },
       {
         id: "bento-cupcakes",
@@ -76,6 +80,27 @@ export const offeringTabs: readonly OfferingTab[] = [
           href: whatsappHref(
             "Hello Chandi, I would like to inquire about a bento cake or cupcakes.",
           ),
+        },
+        image: {
+          src: "/images/bento-cupcakes.jpg",
+          alt: "Boxed cupcakes with piped frosting, ready for a celebration",
+        },
+      },
+      {
+        id: "holy-communion",
+        title: "Holy Communion Cakes",
+        description:
+          "Cakes for Holy Communion, finished with a chalice, cross, and the details of the day.",
+        tags: ["Communion", "Celebration"],
+        action: {
+          label: "Inquire",
+          href: whatsappHref(
+            "Hello Chandi, I would like to inquire about a Holy Communion cake.",
+          ),
+        },
+        image: {
+          src: "/images/holy-communion-chalice.jpg",
+          alt: "Square Holy Communion cake with a gold chalice, grapes, and a cross",
         },
       },
     ],
@@ -96,6 +121,10 @@ export const offeringTabs: readonly OfferingTab[] = [
             "Hello Chandi, I would like to inquire about shorteats.",
           ),
         },
+        image: {
+          src: "/images/savory-shorteats.jpg",
+          alt: "Sandwich platter box with patties, sandwiches, and fried shorteats",
+        },
       },
       {
         id: "sweet-boxes",
@@ -108,18 +137,9 @@ export const offeringTabs: readonly OfferingTab[] = [
             "Hello Chandi, I would like to inquire about sweet boxes.",
           ),
         },
-      },
-      {
-        id: "piped-treats",
-        title: "Chocolate & Rose-Piped Treats",
-        description:
-          "Chocolate pieces and rose-piped sweets for gifting and dessert tables.",
-        tags: ["Chocolate", "Piped"],
-        action: {
-          label: "Inquire",
-          href: whatsappHref(
-            "Hello Chandi, I would like to inquire about chocolate and piped treats.",
-          ),
+        image: {
+          src: "/images/festive-sweet-box.jpg",
+          alt: "Box of pink, white, and lilac piped meringue sweets",
         },
       },
     ],

@@ -1,6 +1,5 @@
 import { whatsappHref } from "@/data/business";
 import { formatLkr, seasonal } from "@/data/seasonal";
-import { whatsappButtonClass } from "@/components/ui/button-styles";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 
@@ -30,23 +29,10 @@ export function SeasonalSpotlightSection() {
                 rel="noopener noreferrer"
                 className="mt-6 text-[11px] font-medium tracking-[0.18em] text-deep uppercase transition-colors hover:text-accent"
               >
-                Inquire →
+                Inquire on WhatsApp
               </a>
             </article>
           ))}
-        </div>
-
-        <div className="mt-12 text-center">
-          <a
-            href={whatsappHref(
-              "Hello Chandi, I would like to inquire about the Christmas Collection.",
-            )}
-            target="_blank"
-            rel="noopener noreferrer"
-            className={whatsappButtonClass}
-          >
-            Inquire on WhatsApp
-          </a>
         </div>
       </Container>
     </section>

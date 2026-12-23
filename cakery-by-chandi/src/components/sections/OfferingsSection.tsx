@@ -17,7 +17,7 @@ export function OfferingsSection() {
           eyebrow="The atelier"
           title="Cakes, sweets"
           emphasis="& structures"
-          subtitle="Two sides of the table — celebration cakes and the sweets that accompany them."
+          subtitle="Two sides of the table - celebration cakes and the sweets that accompany them."
         />
 
         <div
