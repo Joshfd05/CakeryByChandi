@@ -1,3 +1,4 @@
+import Image from "next/image";
 import {
   atelierStory,
   craftAndTraining,
@@ -25,6 +26,17 @@ export function MeetRuvaniSection() {
         <p className="mt-5 text-center font-serif text-lg text-accent italic">
           {atelierStory.signature}
         </p>
+
+        <figure className="mx-auto mt-12 max-w-3xl overflow-hidden border border-accent/40 bg-linen-soft">
+          <Image
+            src={atelierStory.portrait.src}
+            alt={atelierStory.portrait.alt}
+            width={atelierStory.portrait.width}
+            height={atelierStory.portrait.height}
+            sizes="(min-width: 768px) 768px, 100vw"
+            className="h-auto w-full"
+          />
+        </figure>
 
         <div className="mt-16 grid gap-12 md:grid-cols-2 md:gap-16">
           <div>

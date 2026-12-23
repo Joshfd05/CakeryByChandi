@@ -56,6 +56,12 @@ export const atelierStory = {
   quote:
     "A cake should feel considered - in structure, in sugar, and in the way it meets the table.",
   signature: "Ruvani Fernando",
+  portrait: {
+    src: "/images/ruvani-training-award.jpg",
+    alt: "Ruvani Fernando receiving a trophy",
+    width: 1024,
+    height: 732,
+  },
   paragraphs: [
     "Cakery by Chandi is the personal atelier of Ruvani Fernando in Wennappuwa, Sri Lanka. Cakes, wedding structures, and shorteats are made to order.",
     "Each order starts as a conversation on WhatsApp: the occasion, the date, and the cake, sweets, or structure to match it.",
