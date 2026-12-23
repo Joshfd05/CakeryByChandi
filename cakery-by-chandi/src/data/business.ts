@@ -1,5 +1,5 @@
 export const business = {
-  name: "Cakery by Ruvani",
+  name: "Cakery by Chandi",
   shortName: "Ruvani",
   founder: "Ruvani Fernando",
   location: "Wennappuwa, Sri Lanka",
@@ -12,7 +12,8 @@ export const business = {
   facebookUrl:
     "https://www.facebook.com/people/Cakery-by-Chandi/100076172078362/",
   tagline: "Custom cakes, wedding structures & shorteats",
-  logo: "/logo.png",
+  logo: "/logo-light.png",
+  logoDark: "/logo-dark.png",
   logoMark: "/logo-mark.png",
 } as const;
 
@@ -56,7 +57,7 @@ export const atelierStory = {
     "A cake should feel considered - in structure, in sugar, and in the way it meets the table.",
   signature: "Ruvani Fernando",
   paragraphs: [
-    "Cakery by Ruvani is the personal atelier of Ruvani Fernando in Wennappuwa, Sri Lanka. Cakes, wedding structures, and shorteats are made to order.",
+    "Cakery by Chandi is the personal atelier of Ruvani Fernando in Wennappuwa, Sri Lanka. Cakes, wedding structures, and shorteats are made to order.",
     "Each order starts as a conversation on WhatsApp: the occasion, the date, and the cake, sweets, or structure to match it.",
   ],
 } as const;

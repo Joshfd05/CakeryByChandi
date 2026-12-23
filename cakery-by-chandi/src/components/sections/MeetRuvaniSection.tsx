@@ -12,7 +12,7 @@ export function MeetRuvaniSection() {
   return (
     <section id="about" className="bg-linen py-24 md:py-28">
       <Container>
-        <BrandLogo className="mx-auto mb-10 h-auto w-[148px]" />
+        <BrandLogo tone="dark" className="mx-auto mb-10 h-auto w-[148px]" />
         <SectionHeading
           eyebrow={atelierStory.eyebrow}
           title={atelierStory.title}

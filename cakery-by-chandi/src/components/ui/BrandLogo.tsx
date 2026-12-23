@@ -3,12 +3,14 @@ import { business } from "@/data/business";
 
 type BrandLogoProps = {
   variant?: "full" | "mark";
+  tone?: "light" | "dark";
   className?: string;
   priority?: boolean;
 };
 
 export function BrandLogo({
   variant = "full",
+  tone = "light",
   className,
   priority = false,
 }: BrandLogoProps) {
@@ -17,8 +19,8 @@ export function BrandLogo({
       <Image
         src={business.logoMark}
         alt=""
-        width={88}
-        height={82}
+        width={381}
+        height={543}
         className={className}
         priority={priority}
       />
@@ -27,10 +29,10 @@ export function BrandLogo({
 
   return (
     <Image
-      src={business.logo}
+      src={tone === "dark" ? business.logoDark : business.logo}
       alt={business.name}
-      width={580}
-      height={770}
+      width={635}
+      height={823}
       className={className}
       priority={priority}
     />

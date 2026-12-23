@@ -19,7 +19,7 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title:
-    "Cakery by Ruvani | Custom Cakes, Wedding Structures & Shorteats — Wennappuwa, Sri Lanka",
+    "Cakery by Chandi | Custom Cakes, Wedding Structures & Shorteats — Wennappuwa, Sri Lanka",
   description:
     "Personal cake atelier of Ruvani Fernando in Wennappuwa, Sri Lanka. Custom cakes, wedding structures, sugar-craft, and shorteats. Inquiries via WhatsApp.",
 };

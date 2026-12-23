@@ -42,7 +42,7 @@ export function Navbar() {
           <a href="#home" className="flex items-center gap-2.5">
             <BrandLogo variant="mark" className="h-10 w-auto" priority />
             <span className="font-serif text-lg tracking-tight">
-              Cakery <span className="italic">by {business.shortName}</span>
+              Cakery <span className="italic">by Chandi</span>
             </span>
           </a>
 
