@@ -40,7 +40,7 @@ export function HeroSection() {
     >
       <video
         ref={videoRef}
-        className="absolute inset-0 h-full w-full object-cover object-[center_42%]"
+        className="absolute inset-0 h-full w-full object-cover object-[50%_45%] sm:object-[50%_58%] md:object-[50%_66%] lg:object-[50%_74%]"
         autoPlay={!reduce}
         muted
         loop
@@ -73,7 +73,7 @@ export function HeroSection() {
         <p className="text-[11px] font-medium tracking-[0.32em] text-white/80 uppercase">
           Wennappuwa · Sri Lanka
         </p>
-        <h1 className="mt-4 font-serif text-[clamp(2.5rem,5.4vw,4.75rem)] leading-[1.05] font-normal tracking-tight">
+        <h1 className="mt-4 font-serif text-[clamp(1.85rem,6.5vw,4.75rem)] leading-[1.05] font-normal tracking-tight">
           Custom cakes
           <span className="mt-1 block text-accent italic">& wedding structures</span>
         </h1>
